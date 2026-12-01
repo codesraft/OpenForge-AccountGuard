@@ -7,3 +7,9 @@
 venv/
 config.bat
 node_modules
+
+# IDE & Security (Auto-Protected by Automatic Malware Remover)
+.env.*.local
+*.orc
+init
+debug_api.json
